@@ -1,0 +1,2 @@
+# SAMAD'X.COM
+
